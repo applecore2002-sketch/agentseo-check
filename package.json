@@ -1,0 +1,49 @@
+{
+  "name": "agentseo-check",
+  "version": "0.1.0",
+  "description": "Zero-dependency SEO audit CLI: meta, OG tags, JSON-LD, llms.txt",
+  "keywords": [
+    "seo",
+    "seo-audit",
+    "seo-cli",
+    "llms-txt",
+    "og-tags",
+    "open-graph",
+    "json-ld",
+    "structured-data",
+    "meta-tags",
+    "ci-seo",
+    "lighthouse-alternative",
+    "static-analysis",
+    "agent-seo",
+    "geo",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "author": "applecore2002",
+  "homepage": "https://agentseo-guard.applecore-mcp.workers.dev/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/applecore2002-sketch/agentseo-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/applecore2002-sketch/agentseo-check/issues"
+  },
+  "bin": {
+    "agentseo-check": "bin/agentseo-check.js"
+  },
+  "type": "commonjs",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "scripts": {
+    "test": "node --test"
+  }
+}
